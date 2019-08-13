@@ -8,4 +8,4 @@ In order to setup this application for use, you can navigate to the releases sec
 
 ## Source Code Layout
 
-The direct source code for the screen of the application can found in the repository in the lib folder. The main entry point of the application can be found in lib/main.dart. 
+The direct source code for the screen of the application can found in the repository in the lib folder. The main entry point of the application can be found in lib/main.dart. Each file in the lib root folder...
