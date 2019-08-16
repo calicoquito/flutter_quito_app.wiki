@@ -14,6 +14,8 @@
 ### TODO/Future Implementation
 * User should provide credentials then the app should locate the correct server
 
+***
+
 ## Splash Screen
 ### File: [lib/splashscreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/splashscreen.dart)
 
@@ -26,17 +28,27 @@
 ### TODO/Future Implementation
 * the Mattermost server shoud assign the deviceId to each device on log in
 
+***
+
 ## Home Screen
-### File: [lib/homescreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/openscreen.dart)
+### File: [lib/openscreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/openscreen.dart)
 
-
+***
 
 ## Side Drawer
+### File: [lib/sidedrawer.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/sidedrawer.dart)
 
 This drawer can be accessed from the home screen and it contains route to go to the chats screen, the settings screen, which is yet to be implemented and the option to log the user of the app.
 
+***
+
 ## Chats Screen
+### File: [lib/chatscreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/chatscreen.dart)
+
+
+***
 
 ## Messaging Screen
+### File: [lib/openchatscreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/openchatscreen.dart)
 
 This widget listens to a websocket connection exposed by the mattermost server and updates the screen according to the event that is happening.This socket, however, is not channel specific and therefore, the app has to filter the messages itself and display them accordingly.
