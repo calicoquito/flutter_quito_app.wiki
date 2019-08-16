@@ -6,12 +6,18 @@ All though currently hard-coded, this widget would handle taking the users crede
 
 ## Splash Screen
 
+This screen  displays the app logo, while it runs some processes in the background such as fetching all the Mattermost teams that the user belongs to, as well as assigning the device a device Id and getting the server Id that the user belongs to.
+
 ## Home Screen
 
+
+
 ## Side Drawer
+
+This drawer can be accessed from the home screen and it contains route to go to the chats screen, the settings screen, which is yet to be implemented and the option to log the user of the app.
 
 ## Chats Screen
 
 ## Messaging Screen
 
-This widget listens to a websocket connection exposed by the mattermost server and updates the screen according to the event that is happening.
+This widget listens to a websocket connection exposed by the mattermost server and updates the screen according to the event that is happening.This socket, however, is not channel specific and therefore, the app has to filter the messages itself and display them accordingly.
