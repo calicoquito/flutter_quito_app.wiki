@@ -8,8 +8,12 @@
 ### Current Implementation
 * Hard-coded server location
 * accepts username and password and sends them via HTTP POST request to the server
-* if login is successful, the user's server authorization tokens will be saved for future use and move to the splash screen
-* if login failed, because of lack of internet access or invalid credentials then a snackbar will appear with an appropriate error message 
+* If login is successful, the user's server authorization tokens will be saved for future use and move to the splash screen
+* If login failed, because of lack of internet access or invalid credentials then a snackbar will appear with an appropriate error message 
+
+### TODO/Future Implementation
+
+* User should provide credentials then the app should locate the correct server
 
 ## Splash Screen
 
