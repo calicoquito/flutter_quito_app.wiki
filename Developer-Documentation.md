@@ -13,3 +13,5 @@ All though currently hard-coded, this widget would handle taking the users crede
 ## Chats Screen
 
 ## Messaging Screen
+
+This widget listens to a websocket connection exposed by the mattermost server and updates the screen according to the event that is happening.
