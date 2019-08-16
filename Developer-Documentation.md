@@ -15,7 +15,7 @@
 * User should provide credentials then the app should locate the correct server
 
 ## Splash Screen
-### File: lib/splashscreen.dart 
+### File: [lib/splashscreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/splashscreen.dart)
 
 ### Current Implementation
 * displays the app logo
@@ -27,6 +27,7 @@
 * the Mattermost server shoud assign the deviceId to each device on log in
 
 ## Home Screen
+### File: [lib/homescreen.dart](https://github.com/calicoquito/flutter_quito_app/blob/master/lib/openscreen.dart)
 
 
 
