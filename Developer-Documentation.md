@@ -5,7 +5,11 @@
 ## Sign In Screen
 ### File: lib/signinscreen.dart 
 
-All though currently hard-coded, this widget would handle taking the users credentials and sending them to the server via a HTTP POST request for authorization. If valid credentials are provided then the app will log the user in to server. This is done when the Login button is pressed, which fires its onPressed callback where the requests are made. This method also saves crucial information, using Shared Preferences, such as the user's authorization tokens so they can be used even after the app has been closed and reopened
+### Current Implementation
+* Hard-coded server location
+* accepts username and password and sends them via HTTP POST request to the server
+* if login is successful, the user's server authorization tokens will be saved for future use and move to the splash screen
+* if login failed, because of lack of internet access or invalid credentials then a snackbar will appear with an appropriate error message 
 
 ## Splash Screen
 
