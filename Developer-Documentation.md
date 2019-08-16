@@ -12,12 +12,19 @@
 * If login failed, because of lack of internet access or invalid credentials then a snackbar will appear with an appropriate error message 
 
 ### TODO/Future Implementation
-
 * User should provide credentials then the app should locate the correct server
 
 ## Splash Screen
+### File: lib/splashscreen.dart 
 
-This screen  displays the app logo, while it runs some processes in the background such as fetching all the Mattermost teams that the user belongs to, as well as assigning the device a device Id and getting the server Id that the user belongs to.
+### Current Implementation
+* displays the app logo
+* fetches all the Mattermost teams that the user belongs to in the background 
+* assign the device a device Id
+* get the server Id that the user belongs to
+
+### TODO/Future Implementation
+* the Mattermost server shoud assign the deviceId to each device on log in
 
 ## Home Screen
 
